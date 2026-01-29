@@ -17,6 +17,6 @@ if [ ! -d "$filesdir" ]; then
 fi
 
 total=$(find "$filesdir" -mindepth 1 | wc -l)
-lines=$(grep -rIo "$searchstr" "$filesdir" | wc -l)
+lines=$(grep -rI "$searchstr" "$filesdir" | wc -l)
 
 echo "The number of files are $total and the number of matching lines are $lines"
